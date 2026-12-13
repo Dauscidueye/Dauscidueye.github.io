@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="The personal e-portfolio of Muhammad Firdaus Bin Amir, a Computer Science (Data Engineering) student at Universiti Teknologi Malaysia.">
+  <title>Muhammad Firdaus Bin Amir | E-Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="#home">FIRDAUS<span>.</span></a>
+      <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">HOME</a>
+        <a href="#about">ABOUT ME</a>
+        <a href="#projects">PROJECTS</a>
+        <a href="#activities">ACTIVITIES</a>
+        <a href="#toolkit">MY TOOLKIT</a>
+        <a href="#contact">CONTACT</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap hero-grid">
+        <div>
+          <div class="eyebrow"><span class="dot"></span> BACHELOR OF COMPUTER SCIENCE (DATA ENGINEERING) · UTM</div>
+          <p class="overline">PROFESSIONAL E-PORTFOLIO</p>
+          <h1>Hi, I'm<br><span>Muhammad Firdaus Bin Amir.</span></h1>
+          <p class="hero-subtitle">Aspiring Data Engineer · Active Learner · Future Innovator</p>
+          <p class="hero-copy">A Computer Science student passionate about data engineering, technology and continuous learning. I value academic development while actively contributing to university activities and events. Through these experiences, I continue to strengthen my technical knowledge, communication, teamwork and organisational skills.</p>
+          <div class="hero-socials">
+            <a class="social-link" href="https://github.com/Dauscidueye" target="_blank" rel="noopener">⌘ GitHub ↗</a>
+            <a class="social-link" href="https://www.linkedin.com/in/muhammad-firdaus-bin-amir-3604b1434/" target="_blank" rel="noopener">in LinkedIn ↗</a>
+            <a class="social-link" href="mailto:makwanimar@gmail.com">✉ Email</a>
+          </div>
+          <p class="hero-note">✦ ACADEMICALLY DRIVEN &nbsp; · &nbsp; ✦ ACTIVELY INVOLVED &nbsp; · &nbsp; ✦ CONTINUOUSLY GROWING</p>
+        </div>
+        <div class="portrait-frame">
+          <img class="portrait" src="images/portrait.jpeg" alt="Portrait of Muhammad Firdaus Bin Amir">
+          <div class="portrait-tag">Curious mind. Continuous learner.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section tinted" id="about">
+      <div class="wrap">
+        <p class="section-kicker">01 / ABOUT ME</p>
+        <h2 class="section-title">My Journey, My Growth.</h2>
+        <p class="section-intro">Every stage of my education has shaped who I am today. Select a chapter below to explore my background, experiences and the people who have been part of the journey.</p>
+
+        <div class="about-cards">
+          <button class="journey-card" data-panel="school" aria-expanded="true">
+            <span class="card-number">CHAPTER 01</span>
+            <h3>High School</h3>
+            <p>SMK Dusun Nanding · Science Stream</p>
+            <span class="card-action">Explore this chapter ↓</span>
+          </button>
+          <button class="journey-card" data-panel="matric" aria-expanded="false">
+            <span class="card-number">CHAPTER 02</span>
+            <h3>Matriculation</h3>
+            <p>Kolej Matrikulasi Kejuruteraan Kedah</p>
+            <span class="card-action">Explore this chapter ↓</span>
+          </button>
+          <button class="journey-card" data-panel="utm" aria-expanded="false">
+            <span class="card-number">CHAPTER 03</span>
+            <h3>University</h3>
+            <p>Universiti Teknologi Malaysia</p>
+            <span class="card-action">Explore this chapter ↓</span>
+          </button>
+        </div>
+
+        <article class="journey-panel active" id="panel-school">
+          <div class="panel-head"><div><h3>High School — SMK Dusun Nanding</h3><p class="panel-subtitle">Science Stream · Leadership · School Involvement</p></div></div>
+          <p class="panel-copy">My educational journey began at SMK Dusun Nanding, where I studied in the Science Stream. Beyond my academic studies, I took part in school life and developed leadership, responsibility and teamwork through my involvement in student activities.</p>
+          <ul class="experience-list">
+            <li>Science Stream student</li>
+            <li>Corporal in the Malaysian School Youth Cadet Corps (KRS)</li>
+            <li>Assistant Treasurer of the School Resource Centre</li>
+          </ul>
+          <div class="photo-grid">
+            <button class="photo-button" data-image="images/school-group.jpeg"><img src="images/school-group.jpeg" alt="School group activity"><span class="photo-caption">School memories and friendships</span></button>
+            <button class="photo-button" data-image="images/krs-corporal-appointment.jpeg"><img src="images/krs-corporal-appointment.jpeg" alt="KRS corporal appointment ceremony"><span class="photo-caption">KRS Corporal Appointment</span></button>
+            <button class="photo-button" data-image="images/school-graduation.jpeg"><img src="images/school-graduation.jpeg" alt="School graduation ceremony"><span class="photo-caption">A memorable academic milestone</span></button>
+          </div>
+        </article>
+
+        <article class="journey-panel" id="panel-matric">
+          <div class="panel-head"><div><h3>Matriculation — Kolej Matrikulasi Kejuruteraan Kedah</h3><p class="panel-subtitle">Electrical and Electronic Engineering</p></div></div>
+          <p class="panel-copy">My next chapter was at Kolej Matrikulasi Kejuruteraan Kedah, where I pursued Electrical and Electronic Engineering. During this time, I had the opportunity to take part in academic and extracurricular activities that strengthened my teamwork, leadership and problem-solving skills. One of my proudest achievements was winning 1st place in the STEMplosion event. I also served as an organiser for the Ultimate Frisbee competition, where I gained experience in planning activities, coordinating participants and working with a team.</p>
+          <div class="photo-grid four">
+            <button class="photo-button" data-image="images/matric-college.jpeg"><img src="images/matric-college.jpeg" alt="Matriculation college group"><span class="photo-caption">College community</span></button>
+            <button class="photo-button" data-image="images/matric-friends.jpeg"><img src="images/matric-friends.jpeg" alt="Matriculation friends"><span class="photo-caption">Friends and memories</span></button>
+            <button class="photo-button" data-image="images/stem-explosion.jpeg"><img src="images/stem-explosion.jpeg" alt="Taking part in the STEMplosion event"><span class="photo-caption">STEMplosion event</span></button>
+            <button class="photo-button" data-image="images/matric-activities.jpeg"><img src="images/matric-activities.jpeg" alt="Matriculation outdoor activity"><span class="photo-caption">College activities</span></button>
+          </div>
+        </article>
+
+        <article class="journey-panel" id="panel-utm">
+          <div class="panel-head"><div><h3>University — Universiti Teknologi Malaysia (UTM)</h3><p class="panel-subtitle">First Year · Computer Science (Data Engineering) with Honours</p></div></div>
+          <p class="panel-copy">I am currently pursuing a Bachelor of Computer Science (Data Engineering) with Honours at Universiti Teknologi Malaysia. Alongside my academic commitments, I enjoy contributing to campus activities and taking on opportunities that help me grow beyond the classroom.</p>
+          <ul class="experience-list">
+            <li>Served as an emcee during a fire drill activity.</li>
+            <li>Participated as a poetry reciter during Majlis Medal Dekan.</li>
+            <li>Contributed as a crew member for SUSKOM activities.</li>
+          </ul>
+          <div class="photo-grid">
+            <button class="photo-button" data-image="images/utm-emcee.jpeg"><img src="images/utm-emcee.jpeg" alt="Speaking at a university fire drill event"><span class="photo-caption">Emcee — Fire Drill</span></button>
+            <button class="photo-button" data-image="images/utm-medal-ceremony.jpeg"><img src="images/utm-medal-ceremony.jpeg" alt="University Medal Dean ceremony"><span class="photo-caption">Majlis Medal Dekan</span></button>
+            <button class="photo-button" data-image="images/utm-frisbee.jpeg"><img src="images/utm-frisbee.jpeg" alt="University frisbee activity"><span class="photo-caption">University activity and teamwork</span></button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-section" id="projects">
+      <div class="wrap">
+        <p class="section-kicker">02 / MY WORK</p>
+        <h2 class="section-title">Projects.</h2>
+        <p class="section-intro">A collection of ideas and projects developed through my learning in Computer Science. This section will grow as I gain more experience and complete new work.</p>
+        <details class="assignment-details">
+          <summary>
+            <span><span class="section-kicker">ASSIGNMENT 1</span><br>Industry Talk: Creative Thinking</span>
+          </summary>
+          <div class="assignment-content">
+            <img class="assignment-poster" src="images/industry-talk.jpg" alt="Industry Talk on Creative Thinking poster">
+            <p><strong>Speaker:</strong> Dr Zahari Othman, Director of the Centre for Teaching Thinking &amp; Innovation (CenT-TI)</p>
+            <p><strong>Date:</strong> 3 November 2026 · <strong>Time:</strong> 10.00 a.m. – 6.00 p.m. · <strong>Venue:</strong> BK1, Block N28</p>
+            <p><a class="social-link" href="documents/S04-G10.pdf" target="_blank" rel="noopener">View the full Industry Talk report (PDF) ↗</a></p>
+
+            <h3 class="reflection-title">My Reflection</h3>
+            <div class="reflection-copy">
+              <p>From the Industry Talk on Creative Thinking, I gained many valuable insights into different ways of thinking and how they can help me become a better problem-solver. The talk introduced me to the importance of critical, creative, mathematical and scientific thinking. I realised that solving a problem is not simply about finding an answer; it also involves understanding the situation, exploring possibilities, using evidence and choosing the most suitable solution.</p>
+              <p>Firstly, <strong>critical thinking</strong> teaches me to examine information carefully instead of accepting everything immediately. By asking questions, identifying the main issue and considering different points of view, I can make more informed decisions. This is useful when I face challenges because it helps me recognise the causes of a problem and evaluate whether a proposed solution is reasonable and reliable.</p>
+              <p>Secondly, <strong>creative thinking</strong> encourages me to look beyond familiar methods and develop new ideas. Rather than assuming there is only one correct approach, I can brainstorm, explore different possibilities and consider alternative solutions. This is especially important when the usual method does not work. Creative thinking allows me to approach challenges with an open mind and turn ideas into practical improvements.</p>
+              <p>Thirdly, <strong>mathematical thinking</strong> helps me solve problems in a logical and organised way. It involves recognising patterns, analysing numbers, making comparisons and using calculations to support decisions. In real situations, these skills can help me manage resources, interpret data and determine whether a solution is effective. It also reminds me to support my decisions with logical reasoning rather than guesses.</p>
+              <p>Finally, <strong>scientific thinking</strong> teaches me to investigate problems systematically. I can observe what is happening, ask questions, form a hypothesis, test it and analyse the results. If the outcome is not as expected, I can review my approach and try again. This process helps me understand problems based on evidence and encourages me to learn from mistakes.</p>
+              <p>Overall, the talk helped me understand that these four ways of thinking can work together when solving problems. Critical thinking helps me evaluate, creative thinking helps me generate ideas, mathematical thinking helps me analyse and reason, while scientific thinking helps me test solutions using evidence. I hope to practise these approaches in my studies, projects and everyday situations so that I can apply what I have learned in the real world and become a more thoughtful and effective problem-solver.</p>
+            </div>
+          </div>
+        </details>
+
+        <details class="assignment-details video-project-details">
+          <summary>
+            <span><span class="section-kicker">VIDEO PROJECT</span><br>The Data Engineering Lifecycle: Inside Lazada's 11.11 Sale</span>
+          </summary>
+          <div class="assignment-content">
+            <a href="https://www.youtube.com/watch?v=srDxe3DwI0M" target="_blank" rel="noopener" aria-label="Watch The Data Engineering Lifecycle video on YouTube">
+              <img class="assignment-poster" src="images/data-engineering-lifecycle.jpg" alt="The Data Engineering Lifecycle: Inside Lazada's 11.11 Sale — group presentation cover">
+            </a>
+            <p>This video presentation explores how the Data Engineering Lifecycle can be applied to Lazada's 11.11 mega sale, using the sale as a case study to explain how large volumes of data are handled.</p>
+            <p><strong>Project:</strong> The Data Engineering Lifecycle: Inside Lazada's 11.11 Sale</p>
+            <p><strong>Group:</strong> S04-G10 · Logic Labs</p>
+            <p><a class="social-link" href="https://www.youtube.com/watch?v=srDxe3DwI0M" target="_blank" rel="noopener">Watch the video on YouTube ↗</a></p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section class="content-section" id="toolkit">
+      <div class="wrap">
+        <p class="section-kicker">03 / TECHNICAL TOOLKIT</p>
+        <h2 class="section-title">My Toolkit.</h2>
+        <p class="section-intro">The tools and technologies I am learning and using as a Computer Science student.</p>
+        <div class="skills-grid">
+          <article class="skill"><h3>C++</h3><p>Programming fundamentals, problem-solving and writing structured code.</p></article>
+          <article class="skill"><h3>HTML</h3><p>Creating and structuring content for web pages.</p></article>
+          <article class="skill"><h3>CSS</h3><p>Styling web pages and building clear, responsive layouts.</p></article>
+          <article class="skill"><h3>Figma</h3><p>Designing user interfaces, wireframes and visual prototypes.</p></article>
+          <article class="skill"><h3>GitHub</h3><p>Managing project files, tracking changes and publishing web projects.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section tinted" id="activities">
+      <div class="wrap">
+        <p class="section-kicker">03 / BEYOND THE CLASSROOM</p>
+        <h2 class="section-title">Activities & Contributions.</h2>
+        <p class="section-intro">I believe university is also a place to build confidence, meet people and contribute to a wider community. My event and activity experiences help me practise communication, teamwork and responsibility.</p>
+        <div class="university-highlights">
+          <article class="highlight"><img src="images/utm-emcee.jpeg" alt="University fire drill emcee"><div class="highlight-body"><h3>Event Emcee</h3><p>Taking the role of emcee during a fire drill activity, developing confidence and public-speaking experience.</p></div></article>
+          <article class="highlight"><img src="images/utm-medal-ceremony.jpeg" alt="Majlis Medal Dekan"><div class="highlight-body"><h3>Poetry Recitation</h3><p>Participating as a poetry reciter during Majlis Medal Dekan, contributing to a formal university occasion.</p></div></article>
+          <article class="highlight"><img src="images/utm-frisbee.jpeg" alt="University sports activity"><div class="highlight-body"><h3>SUSKOM Crew & Activities</h3><p>Contributing as a crew member and taking part in campus activities that encourage collaboration and student engagement.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section tinted" id="reflection">
+      <div class="wrap">
+        <p class="section-kicker">04 / REFLECTION</p>
+        <h2 class="section-title">Learning Beyond Limits.</h2>
+        <div class="reflection">My journey from secondary school to matriculation and now university has taught me that growth comes from both academic effort and new experiences. I want to keep strengthening my technical foundation while staying involved, learning from others and taking opportunities to develop as a person. My goal is to become a capable, adaptable and responsible future Data Engineer.</div>
+      </div>
+    </section>
+
+    <section class="content-section contact" id="contact">
+      <div class="wrap">
+        <p class="section-kicker">05 / CONTACT</p>
+        <h2 class="section-title">Let's Connect.</h2>
+        <p class="section-intro">Thank you for visiting my e-Portfolio. Feel free to connect with me through the platforms below.</p>
+        <div class="contact-links">
+          <a class="social-link" href="https://github.com/Dauscidueye" target="_blank" rel="noopener">⌘ GitHub ↗</a>
+          <a class="social-link" href="https://www.linkedin.com/in/muhammad-firdaus-bin-amir-3604b1434/" target="_blank" rel="noopener">in LinkedIn ↗</a>
+          <a class="social-link" href="mailto:makwanimar@gmail.com">✉ makwanimar@gmail.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer><div class="wrap footer-row"><span>© 2026 Muhammad Firdaus Bin Amir</span><span>FIRDAUS. · Learn · Grow · Innovate</span></div></footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Expanded photograph">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close image">×</button>
+    <img id="lightboxImage" src="" alt="Expanded portfolio photograph">
+  </div>
+
+  <script>
+    const menuBtn = document.getElementById("menuBtn");
+    const navLinks = document.getElementById("navLinks");
+    menuBtn.addEventListener("click", () => {
+      const opened = navLinks.classList.toggle("open");
+      menuBtn.setAttribute("aria-expanded", String(opened));
+    });
+    navLinks.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
+      navLinks.classList.remove("open");
+      menuBtn.setAttribute("aria-expanded", "false");
+    }));
+
+    const journeyButtons = document.querySelectorAll(".journey-card");
+    const panels = document.querySelectorAll(".journey-panel");
+    journeyButtons.forEach(button => {
+      button.addEventListener("click", () => {
+        const target = button.dataset.panel;
+        journeyButtons.forEach(item => item.setAttribute("aria-expanded", String(item === button)));
+        panels.forEach(panel => panel.classList.toggle("active", panel.id === "panel-" + target));
+      });
+    });
+
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImage = document.getElementById("lightboxImage");
+    document.querySelectorAll(".photo-button").forEach(button => {
+      button.addEventListener("click", () => {
+        lightboxImage.src = button.dataset.image;
+        lightbox.classList.add("open");
+      });
+    });
+    function closeLightbox() {
+      lightbox.classList.remove("open");
+      lightboxImage.src = "";
+    }
+    document.getElementById("lightboxClose").addEventListener("click", closeLightbox);
+    lightbox.addEventListener("click", event => {
+      if (event.target === lightbox) closeLightbox();
+    });
+    document.addEventListener("keydown", event => {
+      if (event.key === "Escape") closeLightbox();
+    });
+  </script>
+</body>
+</html>
