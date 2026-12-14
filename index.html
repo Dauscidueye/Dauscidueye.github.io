@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b1110">
+  <meta name="color-scheme" content="light dark">
+  <meta name="author" content="Muhammad Firdaus Bin Amir">
+  <meta name="description" content="The personal e-portfolio of Muhammad Firdaus Bin Amir, a Computer Science (Data Engineering) student at Universiti Teknologi Malaysia.">
+  <title>Muhammad Firdaus Bin Amir | E-Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <div class="reading-progress" id="readingProgress" aria-hidden="true"><span></span></div>
+  <div class="ambient-glow" aria-hidden="true"></div>
+  <header class="topbar">
+    <nav class="nav wrap" aria-label="Main navigation">
+      <a class="brand" href="#home">FIRDAUS<span>.</span></a>
+      <div class="nav-actions">
+        <button class="icon-action" id="themeToggle" type="button" aria-label="Switch to dark mode" title="Toggle theme">☾</button>
+        <button class="icon-action command-trigger" id="commandTrigger" type="button" aria-label="Open quick navigation" title="Quick navigation (Ctrl/⌘ + K)">⌕</button>
+        <button class="menu-btn" id="menuBtn" aria-label="Open navigation" aria-expanded="false">☰</button>
+      </div>
+      <div class="nav-links" id="navLinks">
+        <a href="#home">HOME</a>
+        <a href="#about">ABOUT ME</a>
+        <a href="#projects">PROJECTS</a>
+        <a href="#activities">ACTIVITIES</a>
+        <a href="#toolkit">MY TOOLKIT</a>
+        <a href="#contact">CONTACT</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="home">
+      <canvas class="hero-network" id="heroNetwork" aria-hidden="true"></canvas>
+      <div class="wrap hero-grid">
+        <div class="hero-copy-column">
+          <div class="eyebrow"><span class="dot"></span> BACHELOR OF COMPUTER SCIENCE (DATA ENGINEERING) · UTM</div>
+          <p class="overline">PROFESSIONAL E-PORTFOLIO</p>
+          <h1>Hi, I'm<br><span>Muhammad Firdaus Bin Amir.</span></h1>
+          <p class="hero-subtitle">Aspiring Data Engineer · Active Learner · Future Innovator</p>
+          <p class="hero-copy">A Computer Science student passionate about data engineering, technology and continuous learning. I value academic development while actively contributing to university activities and events. Through these experiences, I continue to strengthen my technical knowledge, communication, teamwork and organisational skills.</p>
+          <div class="hero-cta"><a class="primary-cta" href="#projects">Explore my work <span>↗</span></a><a class="secondary-cta" href="#about">Discover my journey</a></div>
+          <div class="hero-socials">
+            <a class="social-link" href="https://github.com/Dauscidueye" target="_blank" rel="noopener">⌘ GitHub ↗</a>
+            <a class="social-link" href="https://www.linkedin.com/in/muhammad-firdaus-bin-amir-3604b1434/" target="_blank" rel="noopener">in LinkedIn ↗</a>
+            <a class="social-link" href="mailto:makwanimar@gmail.com">✉ Email</a>
+          </div>
+          <p class="hero-note">✦ ACADEMICALLY DRIVEN &nbsp; · &nbsp; ✦ ACTIVELY INVOLVED &nbsp; · &nbsp; ✦ CONTINUOUSLY GROWING</p>
+          <div class="hero-quickfacts" aria-label="Portfolio highlights">
+            <div><strong>03</strong><span>Education chapters</span></div>
+            <div><strong>02</strong><span>Featured projects</span></div>
+            <div><strong>05</strong><span>Toolkit technologies</span></div>
+          </div>
+          <a class="scroll-cue" href="#about"><span class="scroll-cue-line"></span> EXPLORE MY JOURNEY</a>
+        </div>
+        <div class="hero-side-note"><span class="side-note-line"></span><span>BUILDING A FUTURE<br>IN DATA & TECHNOLOGY</span></div>
+        <div class="portrait-frame">
+          <img class="portrait" src="images/portrait.jpeg" alt="Portrait of Muhammad Firdaus Bin Amir">
+          <div class="portrait-caption">
+            <span class="portrait-caption-index">01 / PROFILE</span>
+            <span class="portrait-caption-text">Curiosity drives progress.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section tinted" id="about">
+      <div class="wrap">
+        <p class="section-kicker">01 / ABOUT ME</p>
+        <h2 class="section-title">My Journey, My Growth.</h2>
+        <p class="section-intro">Every stage of my education has shaped who I am today. Select a chapter below to explore my background, experiences and the people who have been part of the journey.</p>
+
+        <div class="journey-label"><span>THE JOURNEY SO FAR</span><span>2020 — PRESENT</span></div>
+        <div class="about-cards">
+          <button class="journey-card" data-panel="school" aria-expanded="true">
+            <span class="card-number">CHAPTER 01</span>
+            <h3>High School</h3>
+            <p>SMK Dusun Nanding · Science Stream</p>
+            <span class="card-action">Explore this chapter ↓</span>
+          </button>
+          <button class="journey-card" data-panel="matric" aria-expanded="false">
+            <span class="card-number">CHAPTER 02</span>
+            <h3>Matriculation</h3>
+            <p>Kolej Matrikulasi Kejuruteraan Kedah</p>
+            <span class="card-action">Explore this chapter ↓</span>
+          </button>
+          <button class="journey-card" data-panel="utm" aria-expanded="false">
+            <span class="card-number">CHAPTER 03</span>
+            <h3>University</h3>
+            <p>Universiti Teknologi Malaysia</p>
+            <span class="card-action">Explore this chapter ↓</span>
+          </button>
+        </div>
+
+        <article class="journey-panel active" id="panel-school">
+          <div class="panel-head"><div><h3>High School — SMK Dusun Nanding</h3><p class="panel-subtitle">Science Stream · Leadership · School Involvement</p></div></div>
+          <p class="panel-copy">My educational journey began at SMK Dusun Nanding, where I studied in the Science Stream. Beyond my academic studies, I took part in school life and developed leadership, responsibility and teamwork through my involvement in student activities.</p>
+          <ul class="experience-list">
+            <li>Science Stream student</li>
+            <li>Corporal in the Malaysian School Youth Cadet Corps (KRS)</li>
+            <li>Assistant Treasurer of the School Resource Centre</li>
+          </ul>
+          <div class="photo-grid school-photo-grid">
+            <button class="photo-button" data-image="images/school-group.jpeg"><img src="images/school-group.jpeg" alt="School group activity"><span class="photo-caption">School memories and friendships</span></button>
+            <button class="photo-button" data-image="images/krs-corporal-appointment.jpeg"><img src="images/krs-corporal-appointment.jpeg" alt="KRS corporal appointment ceremony"><span class="photo-caption">KRS Corporal Appointment</span></button>
+            <button class="photo-button" data-image="images/school-graduation.jpeg"><img src="images/school-graduation.jpeg" alt="School graduation ceremony"><span class="photo-caption">A memorable academic milestone</span></button>
+          </div>
+        </article>
+
+        <article class="journey-panel" id="panel-matric">
+          <div class="panel-head"><div><h3>Matriculation — Kolej Matrikulasi Kejuruteraan Kedah</h3><p class="panel-subtitle">Electrical and Electronic Engineering</p></div></div>
+          <p class="panel-copy">I was a student at Kolej Matrikulasi Kejuruteraan Kedah, where I pursued Electrical and Electronics Engineering.</p>
+
+          <div class="matric-event-block">
+            <p class="matric-event-label">EVENTS &amp; ACHIEVEMENTS</p>
+            <ul class="experience-list matric-event-points">
+              <li><strong>STEMplosion</strong> – Participant, achieved 1st place.</li>
+              <li><strong>Ultimate Frisbee Competition</strong> – Organiser.</li>
+            </ul>
+          </div>
+
+          <div class="photo-grid four">
+            <button class="photo-button" data-image="images/matric-college.jpeg"><img src="images/matric-college.jpeg" alt="Matriculation college group"><span class="photo-caption">College community</span></button>
+            <button class="photo-button" data-image="images/matric-friends.jpeg"><img src="images/matric-friends.jpeg" alt="Matriculation friends"><span class="photo-caption">Friends and memories</span></button>
+            <button class="photo-button" data-image="images/stem-explosion.jpeg"><img src="images/stem-explosion.jpeg" alt="Taking part in the STEMplosion event"><span class="photo-caption">STEMplosion event</span></button>
+            <button class="photo-button" data-image="images/matric-activities.jpeg"><img src="images/matric-activities.jpeg" alt="Matriculation outdoor activity"><span class="photo-caption">College activities</span></button>
+          </div>
+        </article>
+
+        <article class="journey-panel" id="panel-utm">
+          <div class="panel-head"><div><h3>University — Universiti Teknologi Malaysia (UTM)</h3><p class="panel-subtitle">First Year · Computer Science (Data Engineering) with Honours</p></div></div>
+          <p class="panel-copy">I am currently pursuing a Bachelor of Computer Science (Data Engineering) with Honours at Universiti Teknologi Malaysia. Alongside my academic commitments, I enjoy contributing to campus activities and taking on opportunities that help me grow beyond the classroom.</p>
+          <ul class="experience-list">
+            <li>Served as an emcee during a fire drill activity.</li>
+            <li>Participated as a poetry reciter during Majlis Medal Dekan.</li>
+            <li>Contributed as a crew member for SUSKOM activities.</li>
+          </ul>
+          <div class="photo-grid">
+            <button class="photo-button" data-image="images/utm-emcee.jpeg"><img src="images/utm-emcee.jpeg" alt="Speaking at a university fire drill event"><span class="photo-caption">Emcee — Fire Drill</span></button>
+            <button class="photo-button" data-image="images/utm-medal-ceremony.jpeg"><img src="images/utm-medal-ceremony.jpeg" alt="University Medal Dean ceremony"><span class="photo-caption">Majlis Medal Dekan</span></button>
+            <button class="photo-button" data-image="images/utm-frisbee.jpeg"><img src="images/utm-frisbee.jpeg" alt="University frisbee activity"><span class="photo-caption">University activity and teamwork</span></button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="content-section" id="projects">
+      <div class="wrap">
+        <p class="section-kicker">02 / MY WORK</p>
+        <h2 class="section-title">Projects.</h2>
+        <p class="section-intro">A collection of ideas and projects developed through my learning in Computer Science. This section will grow as I gain more experience and complete new work.</p>
+        <div class="project-overview">
+          <div><span class="overview-index">01</span><span><strong>Industry Talk</strong><small>Reflection & report</small></span></div>
+          <div><span class="overview-index">02</span><span><strong>Data Engineering</strong><small>Group video project</small></span></div>
+          <span class="overview-note">SELECT A PROJECT TO EXPLORE ↘</span>
+        </div>
+        <div class="project-toolbar" aria-label="Filter projects">
+          <span class="project-toolbar-label">EXPLORE WORK</span>
+          <div class="project-filters" role="group" aria-label="Project category">
+            <button class="filter-chip active" type="button" data-filter="all" aria-pressed="true">All work <span>02</span></button>
+            <button class="filter-chip" type="button" data-filter="report" aria-pressed="false">Reports <span>01</span></button>
+            <button class="filter-chip" type="button" data-filter="video" aria-pressed="false">Video <span>01</span></button>
+          </div>
+        </div>
+        <details class="assignment-details" data-category="report">
+          <summary>
+            <span><span class="section-kicker">ASSIGNMENT 1</span><br>Industry Talk: Creative Thinking</span>
+          </summary>
+          <div class="assignment-content">
+            <a class="poster-pdf-link" href="documents/S04-G10.pdf" target="_blank" rel="noopener" aria-label="Open the Industry Talk report PDF">
+        <img class="assignment-poster" src="images/industry-talk.jpg" alt="Open the Industry Talk report PDF">
+      </a>
+            <p><strong>Speaker:</strong> Dr Zahari Othman, Director of the Centre for Teaching Thinking &amp; Innovation (CenT-TI)</p>
+            <p><strong>Date:</strong> 3 November 2026 · <strong>Time:</strong> 10.00 a.m. – 6.00 p.m. · <strong>Venue:</strong> BK1, Block N28</p>
+            <p><a class="social-link" href="documents/S04-G10.pdf" target="_blank" rel="noopener">View the full Industry Talk report (PDF) ↗</a></p>
+
+            <h3 class="reflection-title">My Reflection</h3>
+            <div class="reflection-copy">
+              <p>From the Industry Talk on Creative Thinking, I gained many valuable insights into different ways of thinking and how they can help me become a better problem-solver. The talk introduced me to the importance of critical, creative, mathematical and scientific thinking. I realised that solving a problem is not simply about finding an answer; it also involves understanding the situation, exploring possibilities, using evidence and choosing the most suitable solution.</p>
+              <p>Firstly, <strong>critical thinking</strong> teaches me to examine information carefully instead of accepting everything immediately. By asking questions, identifying the main issue and considering different points of view, I can make more informed decisions. This is useful when I face challenges because it helps me recognise the causes of a problem and evaluate whether a proposed solution is reasonable and reliable.</p>
+              <p>Secondly, <strong>creative thinking</strong> encourages me to look beyond familiar methods and develop new ideas. Rather than assuming there is only one correct approach, I can brainstorm, explore different possibilities and consider alternative solutions. This is especially important when the usual method does not work. Creative thinking allows me to approach challenges with an open mind and turn ideas into practical improvements.</p>
+              <p>Thirdly, <strong>mathematical thinking</strong> helps me solve problems in a logical and organised way. It involves recognising patterns, analysing numbers, making comparisons and using calculations to support decisions. In real situations, these skills can help me manage resources, interpret data and determine whether a solution is effective. It also reminds me to support my decisions with logical reasoning rather than guesses.</p>
+              <p>Finally, <strong>scientific thinking</strong> teaches me to investigate problems systematically. I can observe what is happening, ask questions, form a hypothesis, test it and analyse the results. If the outcome is not as expected, I can review my approach and try again. This process helps me understand problems based on evidence and encourages me to learn from mistakes.</p>
+              <p>Overall, the talk helped me understand that these four ways of thinking can work together when solving problems. Critical thinking helps me evaluate, creative thinking helps me generate ideas, mathematical thinking helps me analyse and reason, while scientific thinking helps me test solutions using evidence. I hope to practise these approaches in my studies, projects and everyday situations so that I can apply what I have learned in the real world and become a more thoughtful and effective problem-solver.</p>
+            </div>
+          </div>
+        </details>
+
+        <details class="assignment-details video-project-details" data-category="video">
+          <summary>
+            <span><span class="section-kicker">VIDEO PROJECT</span><br>The Data Engineering Lifecycle: Inside Lazada's 11.11 Sale</span>
+          </summary>
+          <div class="assignment-content">
+            <a href="https://www.youtube.com/watch?v=srDxe3DwI0M" target="_blank" rel="noopener" aria-label="Watch The Data Engineering Lifecycle video on YouTube">
+              <img class="assignment-poster" src="images/data-engineering-lifecycle.jpg" alt="The Data Engineering Lifecycle: Inside Lazada's 11.11 Sale — group presentation cover">
+            </a>
+            <p>This video presentation explores how the Data Engineering Lifecycle can be applied to Lazada's 11.11 mega sale, using the sale as a case study to explain how large volumes of data are handled.</p>
+            <p><strong>Project:</strong> The Data Engineering Lifecycle: Inside Lazada's 11.11 Sale</p>
+            <p><strong>Group:</strong> S04-G10 · Logic Labs</p>
+            <p><a class="social-link" href="https://www.youtube.com/watch?v=srDxe3DwI0M" target="_blank" rel="noopener">Watch the video on YouTube ↗</a></p>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section class="content-section" id="toolkit">
+      <div class="wrap">
+        <p class="section-kicker">03 / TECHNICAL TOOLKIT</p>
+        <h2 class="section-title">My Toolkit.</h2>
+        <p class="section-intro">The tools and technologies I am learning and using as a Computer Science student.</p>
+        <label class="toolkit-search"><span aria-hidden="true">⌕</span><input id="toolkitSearch" type="search" placeholder="Find a tool (e.g. HTML, C++)..." aria-label="Search toolkit"></label>
+        <p class="toolkit-count" id="toolkitCount" aria-live="polite">Showing 5 tools</p>
+        <div class="skills-grid">
+          <article class="skill"><h3>C++</h3><p>Programming fundamentals, problem-solving and writing structured code.</p></article>
+          <article class="skill"><h3>HTML</h3><p>Creating and structuring content for web pages.</p></article>
+          <article class="skill"><h3>CSS</h3><p>Styling web pages and building clear, responsive layouts.</p></article>
+          <article class="skill"><h3>Figma</h3><p>Designing user interfaces, wireframes and visual prototypes.</p></article>
+          <article class="skill"><h3>GitHub</h3><p>Managing project files, tracking changes and publishing web projects.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section tinted" id="activities">
+      <div class="wrap">
+        <p class="section-kicker">03 / BEYOND THE CLASSROOM</p>
+        <h2 class="section-title">Activities & Contributions.</h2>
+        <p class="section-intro">I believe university is also a place to build confidence, meet people and contribute to a wider community. My event and activity experiences help me practise communication, teamwork and responsibility.</p>
+        <div class="university-highlights">
+          <article class="highlight"><img src="images/utm-emcee.jpeg" alt="University fire drill emcee"><div class="highlight-body"><h3>Event Emcee</h3><p>Taking the role of emcee during a fire drill activity, developing confidence and public-speaking experience.</p></div></article>
+          <article class="highlight"><img src="images/utm-medal-ceremony.jpeg" alt="Majlis Medal Dekan"><div class="highlight-body"><h3>Poetry Recitation</h3><p>Participating as a poetry reciter during Majlis Medal Dekan, contributing to a formal university occasion.</p></div></article>
+          <article class="highlight"><img src="images/utm-frisbee.jpeg" alt="University sports activity"><div class="highlight-body"><h3>SUSKOM Crew & Activities</h3><p>Contributing as a crew member and taking part in campus activities that encourage collaboration and student engagement.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="content-section tinted" id="reflection">
+      <div class="wrap">
+        <p class="section-kicker">04 / REFLECTION</p>
+        <h2 class="section-title">Learning Beyond Limits.</h2>
+        <div class="reflection">My journey from secondary school to matriculation and now university has taught me that growth comes from both academic effort and new experiences. I want to keep strengthening my technical foundation while staying involved, learning from others and taking opportunities to develop as a person. My goal is to become a capable, adaptable and responsible future Data Engineer.</div>
+      </div>
+    </section>
+
+    <section class="content-section contact" id="contact">
+      <div class="wrap">
+        <p class="section-kicker">05 / CONTACT</p>
+        <h2 class="section-title">Let's Connect.</h2>
+        <p class="section-intro">Thank you for visiting my e-Portfolio. Feel free to connect with me through the platforms below.</p>
+        <div class="contact-links">
+          <a class="social-link" href="https://github.com/Dauscidueye" target="_blank" rel="noopener">⌘ GitHub ↗</a>
+          <a class="social-link" href="https://www.linkedin.com/in/muhammad-firdaus-bin-amir-3604b1434/" target="_blank" rel="noopener">in LinkedIn ↗</a>
+          <a class="social-link" href="mailto:makwanimar@gmail.com">✉ makwanimar@gmail.com</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">↑</button>
+  <div class="command-overlay" id="commandOverlay" aria-hidden="true">
+    <div class="command-panel" role="dialog" aria-modal="true" aria-label="Quick navigation">
+      <div class="command-heading"><span>QUICK NAVIGATION</span><button id="commandClose" type="button" aria-label="Close quick navigation">×</button></div>
+      <label class="command-search-wrap"><span>⌕</span><input id="commandSearch" type="search" placeholder="Where would you like to go?" autocomplete="off"></label>
+      <div class="command-results" id="commandResults">
+        <a href="#home"><span>01</span><strong>Home</strong><small>Introduction</small><kbd>↵</kbd></a>
+        <a href="#about"><span>02</span><strong>About me</strong><small>Education journey</small><kbd>↵</kbd></a>
+        <a href="#projects"><span>03</span><strong>Projects</strong><small>Reports & video</small><kbd>↵</kbd></a>
+        <a href="#toolkit"><span>04</span><strong>Toolkit</strong><small>Skills & technologies</small><kbd>↵</kbd></a>
+        <a href="#activities"><span>05</span><strong>Activities</strong><small>Beyond the classroom</small><kbd>↵</kbd></a>
+        <a href="#contact"><span>06</span><strong>Contact</strong><small>Let's connect</small><kbd>↵</kbd></a>
+      </div>
+      <p class="command-hint">Navigate with ↑ ↓ · Enter to select · Esc to close</p>
+    </div>
+  </div>
+  <div class="interaction-toast" id="interactionToast" role="status" aria-live="polite"></div>
+  <footer><div class="wrap footer-row"><span>© <span id="currentYear">2026</span> Muhammad Firdaus Bin Amir</span><span>FIRDAUS. · Learn · Grow · Innovate</span><span class="footer-built"><i></i> DESIGNED WITH CURIOSITY</span></div></footer>
+
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Expanded photograph">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close image">×</button>
+    <img id="lightboxImage" src="" alt="Expanded portfolio photograph">
+  </div>
+<script>
+    const menuBtn = document.getElementById("menuBtn");
+    const navLinks = document.getElementById("navLinks");
+    menuBtn.addEventListener("click", () => {
+      const opened = navLinks.classList.toggle("open");
+      menuBtn.setAttribute("aria-expanded", String(opened));
+    });
+    navLinks.querySelectorAll("a").forEach(link => link.addEventListener("click", () => {
+      navLinks.classList.remove("open");
+      menuBtn.setAttribute("aria-expanded", "false");
+    }));
+
+    const journeyButtons = document.querySelectorAll(".journey-card");
+    const panels = document.querySelectorAll(".journey-panel");
+    journeyButtons.forEach(button => {
+      button.addEventListener("click", () => {
+        const target = button.dataset.panel;
+        journeyButtons.forEach(item => item.setAttribute("aria-expanded", String(item === button)));
+        panels.forEach(panel => panel.classList.toggle("active", panel.id === "panel-" + target));
+      });
+    });
+
+    const lightbox = document.getElementById("lightbox");
+    const lightboxImage = document.getElementById("lightboxImage");
+    document.querySelectorAll(".photo-button").forEach(button => {
+      button.addEventListener("click", () => {
+        lightboxImage.src = button.dataset.image;
+        lightbox.classList.add("open");
+      });
+    });
+    function closeLightbox() {
+      lightbox.classList.remove("open");
+      lightboxImage.src = "";
+    }
+    document.getElementById("lightboxClose").addEventListener("click", closeLightbox);
+    lightbox.addEventListener("click", event => {
+      if (event.target === lightbox) closeLightbox();
+    });
+    document.addEventListener("keydown", event => {
+      if (event.key === "Escape") closeLightbox();
+    });
+const revealTargets = document.querySelectorAll(
+      ".hero-grid > div, .content-section .section-kicker, .content-section .section-title, " +
+      ".content-section .section-intro, .journey-card, .journey-panel, .assignment-details, " +
+      ".skill, .highlight, .info-card, .stage, .reflection"
+    );
+    revealTargets.forEach((item, index) => {
+      item.classList.add("reveal-on-scroll");
+      if (item.matches(".journey-card, .skill, .highlight")) {
+        item.style.setProperty("--reveal-delay", `${(index % 4) * 70}ms`);
+      }
+    });
+    if ("IntersectionObserver" in window) {
+      const revealObserver = new IntersectionObserver((entries, observer) => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) { entry.target.classList.add("is-visible"); observer.unobserve(entry.target); }
+        });
+      }, { threshold: 0.12 });
+      revealTargets.forEach(item => revealObserver.observe(item));
+    } else { revealTargets.forEach(item => item.classList.add("is-visible")); }
+
+
+    // Reading progress, scroll-to-top and active section navigation.
+    const progressBar = document.querySelector("#readingProgress span");
+    const backToTop = document.getElementById("backToTop");
+    const navAnchors = [...document.querySelectorAll(".nav-links a")];
+    const trackedSections = navAnchors.map(a => document.querySelector(a.getAttribute("href"))).filter(Boolean);
+    let scrollTicking = false;
+    function updateScrollUI() {
+      const maxScroll = document.documentElement.scrollHeight - window.innerHeight;
+      const percent = maxScroll > 0 ? (window.scrollY / maxScroll) * 100 : 0;
+      progressBar.style.width = percent + "%";
+      backToTop.classList.toggle("visible", window.scrollY > 520);
+      scrollTicking = false;
+    }
+    window.addEventListener("scroll", () => {
+      if (!scrollTicking) {
+        window.requestAnimationFrame(updateScrollUI);
+        scrollTicking = true;
+      }
+    }, { passive: true });
+    updateScrollUI();
+    backToTop.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+
+    if ("IntersectionObserver" in window) {
+      const sectionSpy = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            navAnchors.forEach(link => {
+              const active = link.getAttribute("href") === "#" + entry.target.id;
+              link.classList.toggle("active", active);
+              if (active) link.setAttribute("aria-current", "location");
+              else link.removeAttribute("aria-current");
+            });
+          }
+        });
+      }, { rootMargin: "-35% 0px -55% 0px", threshold: 0 });
+      trackedSections.forEach(section => sectionSpy.observe(section));
+    }
+
+    // Theme switch remembers the visitor's choice on this device.
+    const themeToggle = document.getElementById("themeToggle");
+    const storedTheme = localStorage.getItem("firdaus-theme");
+    if (storedTheme === "dark") document.documentElement.dataset.theme = "dark";
+    function syncThemeButton() {
+      const dark = document.documentElement.dataset.theme === "dark";
+      themeToggle.textContent = dark ? "☀" : "☾";
+      themeToggle.setAttribute("aria-label", dark ? "Switch to light mode" : "Switch to dark mode");
+      themeToggle.title = dark ? "Switch to light mode" : "Switch to dark mode";
+    }
+    syncThemeButton();
+    themeToggle.addEventListener("click", () => {
+      const dark = document.documentElement.dataset.theme !== "dark";
+      document.documentElement.dataset.theme = dark ? "dark" : "light";
+      localStorage.setItem("firdaus-theme", dark ? "dark" : "light");
+      syncThemeButton();
+      showToast(dark ? "Dark mode enabled" : "Light mode enabled");
+    });
+
+    // Command palette: Ctrl/Command + K, searchable section shortcuts.
+    const commandOverlay = document.getElementById("commandOverlay");
+    const commandSearch = document.getElementById("commandSearch");
+    const commandLinks = [...document.querySelectorAll("#commandResults a")];
+    let commandIndex = 0;
+    function visibleCommandLinks() {
+      return commandLinks.filter(link => !link.hidden);
+    }
+    function openCommandPalette() {
+      commandOverlay.classList.add("open");
+      commandOverlay.setAttribute("aria-hidden", "false");
+      commandSearch.value = "";
+      filterCommands("");
+      window.setTimeout(() => commandSearch.focus(), 40);
+    }
+    function closeCommandPalette() {
+      commandOverlay.classList.remove("open");
+      commandOverlay.setAttribute("aria-hidden", "true");
+      document.getElementById("commandTrigger").focus();
+    }
+    function filterCommands(query) {
+      const q = query.trim().toLowerCase();
+      commandLinks.forEach(link => link.hidden = !link.textContent.toLowerCase().includes(q));
+      commandIndex = 0;
+      highlightCommand();
+    }
+    function highlightCommand() {
+      const visible = visibleCommandLinks();
+      commandLinks.forEach(link => link.classList.remove("selected"));
+      if (visible.length) visible[commandIndex]?.classList.add("selected");
+    }
+    document.getElementById("commandTrigger").addEventListener("click", openCommandPalette);
+    document.getElementById("commandClose").addEventListener("click", closeCommandPalette);
+    commandOverlay.addEventListener("click", event => {
+      if (event.target === commandOverlay) closeCommandPalette();
+    });
+    commandSearch.addEventListener("input", () => filterCommands(commandSearch.value));
+    commandLinks.forEach(link => link.addEventListener("click", () => {
+      closeCommandPalette();
+      showToast("Taking you to " + link.querySelector("strong").textContent);
+    }));
+    document.addEventListener("keydown", event => {
+      if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === "k") {
+        event.preventDefault();
+        openCommandPalette();
+      }
+      if (!commandOverlay.classList.contains("open")) return;
+      const visible = visibleCommandLinks();
+      if (event.key === "Escape") closeCommandPalette();
+      if (event.key === "ArrowDown" && visible.length) {
+        event.preventDefault();
+        commandIndex = (commandIndex + 1) % visible.length;
+        highlightCommand();
+      }
+      if (event.key === "ArrowUp" && visible.length) {
+        event.preventDefault();
+        commandIndex = (commandIndex - 1 + visible.length) % visible.length;
+        highlightCommand();
+      }
+      if (event.key === "Enter" && visible.length) visible[commandIndex].click();
+    });
+
+    // Project category filters.
+    const projectFilters = [...document.querySelectorAll(".filter-chip")];
+    const projectCards = [...document.querySelectorAll(".assignment-details[data-category]")];
+    projectFilters.forEach(chip => chip.addEventListener("click", () => {
+      const filter = chip.dataset.filter;
+      projectFilters.forEach(item => {
+        const active = item === chip;
+        item.classList.toggle("active", active);
+        item.setAttribute("aria-pressed", String(active));
+      });
+      projectCards.forEach(card => {
+        card.classList.toggle("filtered-out", filter !== "all" && card.dataset.category !== filter);
+      });
+    }));
+
+    // Toolkit live search.
+    const toolkitSearch = document.getElementById("toolkitSearch");
+    const toolkitItems = [...document.querySelectorAll(".skills-grid .skill")];
+    const toolkitCount = document.getElementById("toolkitCount");
+    toolkitSearch.addEventListener("input", () => {
+      const query = toolkitSearch.value.trim().toLowerCase();
+      let count = 0;
+      toolkitItems.forEach(item => {
+        const match = item.textContent.toLowerCase().includes(query);
+        item.classList.toggle("filtered-out", !match);
+        if (match) count++;
+      });
+      toolkitCount.textContent = `Showing ${count} of ${toolkitItems.length} tools`;
+    });
+
+    // Toast feedback for small interactions.
+    const toast = document.getElementById("interactionToast");
+    let toastTimer;
+    function showToast(message) {
+      toast.textContent = message;
+      toast.classList.add("show");
+      window.clearTimeout(toastTimer);
+      toastTimer = window.setTimeout(() => toast.classList.remove("show"), 2100);
+    }
+
+    // Improve keyboard accessibility for the photo lightbox.
+    const photoButtons = [...document.querySelectorAll(".photo-button")];
+    photoButtons.forEach((button, index) => {
+      button.setAttribute("aria-label", "View photo " + (index + 1) + ": " + (button.querySelector("img")?.alt || "portfolio photo"));
+    });
+
+
+    // Signature motion layer: subtle network animation in the hero.
+    const networkCanvas = document.getElementById("heroNetwork");
+    if (networkCanvas && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+      const ctx = networkCanvas.getContext("2d");
+      let nodes = [];
+      let frameId;
+      let canvasWidth = 0, canvasHeight = 0;
+      function setupNetwork() {
+        const rect = networkCanvas.getBoundingClientRect();
+        const dpr = Math.min(window.devicePixelRatio || 1, 1.6);
+        canvasWidth = rect.width;
+        canvasHeight = rect.height;
+        networkCanvas.width = Math.round(rect.width * dpr);
+        networkCanvas.height = Math.round(rect.height * dpr);
+        ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        const count = Math.min(54, Math.max(22, Math.floor(rect.width / 24)));
+        nodes = Array.from({ length: count }, () => ({
+          x: Math.random() * rect.width,
+          y: Math.random() * rect.height,
+          vx: (Math.random() - .5) * .22,
+          vy: (Math.random() - .5) * .22,
+          r: Math.random() * 1.5 + .7
+        }));
+      }
+      function drawNetwork() {
+        ctx.clearRect(0, 0, canvasWidth, canvasHeight);
+        const maxDistance = 125;
+        for (let i = 0; i < nodes.length; i++) {
+          const a = nodes[i];
+          a.x += a.vx; a.y += a.vy;
+          if (a.x < 0 || a.x > canvasWidth) a.vx *= -1;
+          if (a.y < 0 || a.y > canvasHeight) a.vy *= -1;
+          ctx.beginPath();
+          ctx.arc(a.x, a.y, a.r, 0, Math.PI * 2);
+          ctx.fillStyle = "rgba(8,127,128,.42)";
+          ctx.fill();
+          for (let j = i + 1; j < nodes.length; j++) {
+            const b = nodes[j];
+            const dx = a.x - b.x, dy = a.y - b.y;
+            const distance = Math.hypot(dx, dy);
+            if (distance < maxDistance) {
+              ctx.beginPath();
+              ctx.moveTo(a.x, a.y);
+              ctx.lineTo(b.x, b.y);
+              ctx.strokeStyle = `rgba(8,127,128,${(1 - distance / maxDistance) * .12})`;
+              ctx.lineWidth = .7;
+              ctx.stroke();
+            }
+          }
+        }
+        frameId = window.requestAnimationFrame(drawNetwork);
+      }
+      setupNetwork();
+      drawNetwork();
+      window.addEventListener("resize", () => {
+        window.cancelAnimationFrame(frameId);
+        setupNetwork();
+        drawNetwork();
+      }, { passive: true });
+      document.addEventListener("visibilitychange", () => {
+        if (document.hidden) window.cancelAnimationFrame(frameId);
+        else drawNetwork();
+      });
+    }
+
+    // Cursor-following ambient spotlight on pointer devices only.
+    if (window.matchMedia("(pointer:fine)").matches) {
+      document.addEventListener("pointermove", event => {
+        document.documentElement.style.setProperty("--pointer-x", event.clientX + "px");
+        document.documentElement.style.setProperty("--pointer-y", event.clientY + "px");
+      }, { passive: true });
+    }
+
+    // Gentle magnetic response for primary interactive elements.
+    document.querySelectorAll(".social-link, .filter-chip, .icon-action").forEach(element => {
+      element.addEventListener("pointermove", event => {
+        if (!window.matchMedia("(pointer:fine)").matches) return;
+        const rect = element.getBoundingClientRect();
+        const dx = (event.clientX - rect.left - rect.width / 2) * .055;
+        const dy = (event.clientY - rect.top - rect.height / 2) * .055;
+        element.style.transform = `translate(${dx}px, ${dy}px)`;
+      });
+      element.addEventListener("pointerleave", () => { element.style.transform = ""; });
+    });
+
+    // Keep the footer year current.
+    const yearNode = document.getElementById("currentYear");
+    if (yearNode) yearNode.textContent = new Date().getFullYear();
+
+    // Close navigation overlays and menus consistently with Escape.
+    document.addEventListener("keydown", event => {
+      if (event.key === "Escape") {
+        navLinks.classList.remove("open");
+        menuBtn.setAttribute("aria-expanded", "false");
+        if (lightbox.classList.contains("open")) closeLightbox();
+      }
+    });
+
+    // Make the command palette accessible from the "/" key when not typing.
+    document.addEventListener("keydown", event => {
+      const target = event.target;
+      const typing = target && (target.matches("input, textarea, select") || target.isContentEditable);
+      if (event.key === "/" && !typing && !event.ctrlKey && !event.metaKey && !event.altKey) {
+        event.preventDefault();
+        openCommandPalette();
+      }
+    });
+
+  </script>
+</body>
+</html>
